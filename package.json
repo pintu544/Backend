@@ -10,14 +10,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pintu/news-explorer-api.git"
+    "url": "git+https://github.com/pintu544/news-explorer-api.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/pintu/news-explorer-api/issues"
+    "url": "https://github.com/pintu544/news-explorer-api/issues"
   },
-  "homepage": "https://github.com/pintu/news-explorer-api#readme",
+  "homepage": "https://github.com/pintu544/news-explorer-api#readme",
   "keywords": [],
   "dependencies": {
     "bcrypt": "^5.1.1",

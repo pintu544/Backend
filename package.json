@@ -12,7 +12,7 @@
     "type": "git",
     "url": "git+https://github.com/pintu/news-explorer-api.git"
   },
-  "author": "pintu",
+  "author": "",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/pintu/news-explorer-api/issues"
